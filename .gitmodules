@@ -1,0 +1,24 @@
+[submodule "Laboratorios/Prediccion-Abandono-AutoAI-RetailGo"]
+	path = Laboratorios/Prediccion-Abandono-AutoAI-RetailGo
+	url = https://github.com/JuanGuayazanC/Prediccion-Abandono-AutoAI-RetailGo.git
+	branch = main
+[submodule "Laboratorios/Capacidad-Reutilizable-Modelo-RetailGo"]
+	path = Laboratorios/Capacidad-Reutilizable-Modelo-RetailGo
+	url = https://github.com/JuanGuayazanC/Capacidad-Reutilizable-Modelo-RetailGo.git
+	branch = main
+[submodule "Laboratorios/Mini-RAG-y-Agente-RetailGo"]
+	path = Laboratorios/Mini-RAG-y-Agente-RetailGo
+	url = https://github.com/JuanGuayazanC/Mini-RAG-y-Agente-RetailGo.git
+	branch = main
+[submodule "Laboratorios/Escalabilidad-AWS-Lambda-RetailGo"]
+	path = Laboratorios/Escalabilidad-AWS-Lambda-RetailGo
+	url = https://github.com/JuanGuayazanC/Escalabilidad-AWS-Lambda-RetailGo.git
+	branch = main
+[submodule "Laboratorios/Microservicios-SpringBoot-RetailGo"]
+	path = Laboratorios/Microservicios-SpringBoot-RetailGo
+	url = https://github.com/JuanGuayazanC/Microservicios-SpringBoot-RetailGo.git
+	branch = main
+[submodule "Proyectos/Cafe-Origen-Prototipo"]
+	path = Proyectos/Cafe-Origen-Prototipo
+	url = https://github.com/JuanGuayazanC/Cafe-Origen-Prototipo.git
+	branch = main
