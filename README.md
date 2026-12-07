@@ -2,6 +2,8 @@
 
 Agrupa los laboratorios sobre el caso RetailGo y el proyecto del curso (prototipo del Café Origen).
 
+Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
+
 ## Autor
 
 [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
@@ -28,13 +30,22 @@ Transformacion-Digital-y-Soluciones-Empresariales/
 - Escalabilidad y elasticidad con computación serverless.
 - Microservicios, inversión de control e inyección de dependencias.
 
+## Cosas a tener en cuenta
+
+- Cada submódulo es un repositorio independiente con su propio historial y README.
+
 ## Cómo usar este repositorio
+
+Este repositorio no contiene código directamente: es una colección de repositorios independientes (laboratorios y proyecto), organizados por carpetas. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
+
+- **Para consultar una actividad puntual**: entra directamente a su carpeta en GitHub (o navega el submódulo) y revisa su propio README.
+- **Para tener todo el contenido en tu máquina**:
 
 ```bash
 git clone --recurse-submodules https://github.com/JuanGuayazanC/Transformacion-Digital-y-Soluciones-Empresariales.git
 ```
 
-Si ya clonaste sin submódulos:
+Si ya clonaste el repositorio sin submódulos:
 
 ```bash
 git submodule update --init --recursive
