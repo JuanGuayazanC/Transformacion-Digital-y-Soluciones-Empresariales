@@ -1,24 +1,24 @@
-[submodule "Laboratorios/Prediccion-Abandono-AutoAI-RetailGo"]
-	path = Laboratorios/Prediccion-Abandono-AutoAI-RetailGo
-	url = https://github.com/JuanGuayazanC/Prediccion-Abandono-AutoAI-RetailGo.git
+[submodule "Laboratorios/Prediccion-Abandono-AutoAI-RetailGo-TDSE"]
+	path = Laboratorios/Prediccion-Abandono-AutoAI-RetailGo-TDSE
+	url = https://github.com/JuanGuayazanC/Prediccion-Abandono-AutoAI-RetailGo-TDSE.git
 	branch = main
-[submodule "Laboratorios/Capacidad-Reutilizable-Modelo-RetailGo"]
-	path = Laboratorios/Capacidad-Reutilizable-Modelo-RetailGo
-	url = https://github.com/JuanGuayazanC/Capacidad-Reutilizable-Modelo-RetailGo.git
+[submodule "Laboratorios/Capacidad-Reutilizable-Modelo-RetailGo-TDSE"]
+	path = Laboratorios/Capacidad-Reutilizable-Modelo-RetailGo-TDSE
+	url = https://github.com/JuanGuayazanC/Capacidad-Reutilizable-Modelo-RetailGo-TDSE.git
 	branch = main
-[submodule "Laboratorios/Mini-RAG-y-Agente-RetailGo"]
-	path = Laboratorios/Mini-RAG-y-Agente-RetailGo
-	url = https://github.com/JuanGuayazanC/Mini-RAG-y-Agente-RetailGo.git
+[submodule "Laboratorios/Mini-RAG-y-Agente-RetailGo-TDSE"]
+	path = Laboratorios/Mini-RAG-y-Agente-RetailGo-TDSE
+	url = https://github.com/JuanGuayazanC/Mini-RAG-y-Agente-RetailGo-TDSE.git
 	branch = main
-[submodule "Laboratorios/Escalabilidad-AWS-Lambda-RetailGo"]
-	path = Laboratorios/Escalabilidad-AWS-Lambda-RetailGo
-	url = https://github.com/JuanGuayazanC/Escalabilidad-AWS-Lambda-RetailGo.git
+[submodule "Laboratorios/Escalabilidad-AWS-Lambda-RetailGo-TDSE"]
+	path = Laboratorios/Escalabilidad-AWS-Lambda-RetailGo-TDSE
+	url = https://github.com/JuanGuayazanC/Escalabilidad-AWS-Lambda-RetailGo-TDSE.git
 	branch = main
-[submodule "Laboratorios/Microservicios-SpringBoot-RetailGo"]
-	path = Laboratorios/Microservicios-SpringBoot-RetailGo
-	url = https://github.com/JuanGuayazanC/Microservicios-SpringBoot-RetailGo.git
+[submodule "Laboratorios/Microservicios-SpringBoot-RetailGo-TDSE"]
+	path = Laboratorios/Microservicios-SpringBoot-RetailGo-TDSE
+	url = https://github.com/JuanGuayazanC/Microservicios-SpringBoot-RetailGo-TDSE.git
 	branch = main
-[submodule "Proyectos/Cafe-Origen-Prototipo"]
-	path = Proyectos/Cafe-Origen-Prototipo
-	url = https://github.com/JuanGuayazanC/Cafe-Origen-Prototipo.git
+[submodule "Proyectos/Cafe-Origen-Prototipo-TDSE"]
+	path = Proyectos/Cafe-Origen-Prototipo-TDSE
+	url = https://github.com/JuanGuayazanC/Cafe-Origen-Prototipo-TDSE.git
 	branch = main

@@ -14,13 +14,13 @@ Escuela Colombiana de Ingeniería Julio Garavito
 ```
 Transformacion-Digital-y-Soluciones-Empresariales/
 ├── Laboratorios/
-│   ├── Capacidad-Reutilizable-Modelo-RetailGo/
-│   ├── Escalabilidad-AWS-Lambda-RetailGo/
-│   ├── Mini-RAG-y-Agente-RetailGo/
-│   ├── Microservicios-SpringBoot-RetailGo/
-│   └── Prediccion-Abandono-AutoAI-RetailGo/
+│   ├── Capacidad-Reutilizable-Modelo-RetailGo-TDSE/
+│   ├── Escalabilidad-AWS-Lambda-RetailGo-TDSE/
+│   ├── Mini-RAG-y-Agente-RetailGo-TDSE/
+│   ├── Microservicios-SpringBoot-RetailGo-TDSE/
+│   └── Prediccion-Abandono-AutoAI-RetailGo-TDSE/
 └── Proyectos/
-    └── Cafe-Origen-Prototipo/
+    └── Cafe-Origen-Prototipo-TDSE/
 ```
 
 ## Temas del curso
