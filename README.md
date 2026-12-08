@@ -34,6 +34,14 @@ Transformacion-Digital-y-Soluciones-Empresariales/
 
 - Cada submódulo es un repositorio independiente con su propio historial y README.
 
+## Herramientas
+
+- **IBM watsonx.ai (AutoAI)** — predicción de abandono de clientes.
+- **Python** y **Jupyter Notebook** — modelos y laboratorios.
+- **RAG y agentes** — Mini-RAG con embeddings y un agente que usa herramientas.
+- **AWS Lambda** — escalabilidad y elasticidad serverless.
+- **Java** y **Spring Boot** — microservicios con inversión de control.
+
 ## Cómo usar este repositorio
 
 Este repositorio no contiene código directamente: es una colección de repositorios independientes (laboratorios y proyecto), organizados por carpetas. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
