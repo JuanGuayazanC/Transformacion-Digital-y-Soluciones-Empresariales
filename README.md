@@ -34,6 +34,10 @@ Transformacion-Digital-y-Soluciones-Empresariales/
 
 - Cada submódulo es un repositorio independiente con su propio historial y README.
 
+## Profesor
+
+César René Beltrán Sotelo.
+
 ## Herramientas
 
 - **IBM watsonx.ai (AutoAI)** — predicción de abandono de clientes.
