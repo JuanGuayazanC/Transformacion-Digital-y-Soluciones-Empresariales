@@ -14,9 +14,9 @@
 	path = Laboratorios/Escalabilidad-AWS-Lambda-RetailGo-TDSE
 	url = https://github.com/JuanGuayazanC/Escalabilidad-AWS-Lambda-RetailGo-TDSE.git
 	branch = main
-[submodule "Laboratorios/Microservicios-SpringBoot-RetailGo-TDSE"]
-	path = Laboratorios/Microservicios-SpringBoot-RetailGo-TDSE
-	url = https://github.com/JuanGuayazanC/Microservicios-SpringBoot-RetailGo-TDSE.git
+[submodule "Laboratorios/Microservicios-Inversion-de-Control-RetailGo-TDSE"]
+	path = Laboratorios/Microservicios-Inversion-de-Control-RetailGo-TDSE
+	url = https://github.com/JuanGuayazanC/Microservicios-Inversion-de-Control-RetailGo-TDSE.git
 	branch = main
 [submodule "Proyectos/Cafe-Origen-Prototipo-TDSE"]
 	path = Proyectos/Cafe-Origen-Prototipo-TDSE

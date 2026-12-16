@@ -28,7 +28,7 @@ Escuela Colombiana de Ingeniería Julio Garavito
  ┃ ┣ 🔗 Capacidad-Reutilizable-Modelo-RetailGo-TDSE    # Laboratorio 3: de un modelo entrenado a una capacidad reutilizable
  ┃ ┣ 🔗 Mini-RAG-y-Agente-RetailGo-TDSE                # Laboratorio 4: Mini-RAG, embeddings y un primer agente
  ┃ ┣ 🔗 Escalabilidad-AWS-Lambda-RetailGo-TDSE         # Laboratorio 5: escalabilidad y elasticidad con AWS Lambda
- ┃ ┗ 🔗 Microservicios-SpringBoot-RetailGo-TDSE        # Laboratorio 6: microservicios con inversión de control en Java
+ ┃ ┗ 🔗 Microservicios-Inversion-de-Control-RetailGo-TDSE        # Laboratorio 6: microservicios con inversión de control en Java
  ┣ 📂 Proyectos/          # 🔗 Submódulo → proyecto del curso
  ┃ ┗ 🔗 Cafe-Origen-Prototipo-TDSE                     # Prototipo del Café Origen: cambios de pedido a productores
  ┣ ⚙️ .gitmodules          # Rutas y URL de los submódulos
