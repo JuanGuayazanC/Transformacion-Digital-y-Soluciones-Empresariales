@@ -4,16 +4,14 @@ Agrupa los laboratorios sobre el caso RetailGo y el proyecto del curso, el proto
 
 Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
-## Autor
+## Sobre la materia
 
-CÉSAR RENÉ BELTRÁN SOTELO  
-* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
+**Transformación Digital y Soluciones Empresariales (TDSE)**  
+Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios en Gestión y Arquitectura de Datos, Tecnología y Ciberseguridad  
+Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 
-Transformación Digital y Soluciones Empresariales (TDSE-201)  
-Decanatura Ingeniería de Sistemas (ISIS)  
-Ingeniería de Sistemas  
-Escuela Colombiana de Ingeniería Julio Garavito  
-2026-2  
+**Profesor:** CÉSAR RENÉ BELTRÁN SOTELO  
+**Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
 ## Proyectos destacados
 
@@ -53,7 +51,14 @@ El curso trata cómo llevar una empresa a soluciones digitales, con el caso Reta
 
 ## Herramientas
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![IBM watsonx](https://img.shields.io/badge/IBM%20watsonx-052FAD?style=flat-square&logo=ibm&logoColor=white) ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" alt="Logo de Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="60" alt="Logo de Jupyter" title="Jupyter" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" width="60" alt="Logo de IBM watsonx" title="IBM watsonx" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="60" alt="Logo de AWS Lambda" title="AWS Lambda" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="60" alt="Logo de Java" title="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" width="60" alt="Logo de Maven" title="Maven" />
+</p>
 
 - **IBM watsonx.ai (AutoAI):** predicción de abandono de clientes (laboratorio 2).
 - **Python y Jupyter Notebook:** cuadernos de los laboratorios 2 a 5 y el prototipo del Café Origen.
