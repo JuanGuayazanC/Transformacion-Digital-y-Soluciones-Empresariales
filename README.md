@@ -17,6 +17,13 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 
 - [Prototipo Café Origen](https://github.com/JuanGuayazanC/Cafe-Origen-Prototipo-TDSE): API en Python que gestiona los cambios de pedido entre compradores y productores de café, con reglas de negocio, idempotencia y 11 pruebas.
 
+## Información académica
+
+**Unidad académica:** Decanatura de Ingeniería de Sistemas (ISIS)  
+**Centro de estudios:** Gestión y Arquitectura de Datos, Tecnología y Ciberseguridad  
+**Programa:** Ingeniería de Sistemas  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+
 ## Estructura del proyecto
 
 ```
