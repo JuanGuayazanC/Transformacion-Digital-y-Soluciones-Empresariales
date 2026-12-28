@@ -65,8 +65,10 @@ El curso trata cómo llevar una empresa a soluciones digitales, con el caso Reta
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="60" alt="Logo de AWS Lambda" title="AWS Lambda" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="60" alt="Logo de Java" title="Java" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" width="60" alt="Logo de Maven" title="Maven" />
+  <img src="https://raw.githubusercontent.com/biolab/orange3/master/Orange/canvas/icons/orange-256.png" width="60" alt="Logo de Orange Data Mining" title="Orange Data Mining" />
 </p>
 
+- **Orange Data Mining:** análisis y visualización de datos mediante flujos de trabajo visuales.
 - **IBM watsonx.ai (AutoAI):** predicción de abandono de clientes (laboratorio 2).
 - **Python y Jupyter Notebook:** cuadernos de los laboratorios 2 a 5 y el prototipo del Café Origen.
 - **AWS Lambda:** escalabilidad y elasticidad serverless (laboratorio 5).
